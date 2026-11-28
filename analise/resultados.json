@@ -142,13 +142,32 @@
   "precisao": 100.0,
   "sensibilidade": 9.1
  },
+ "precisao_dic_machista": {
+  "n": 120,
+  "confirmados": 79,
+  "pct": 65.8,
+  "ic": [
+   57.0,
+   73.7
+  ]
+ },
+ "precisao_dic_punitiva": {
+  "n": 100,
+  "confirmados": 77,
+  "pct": 77.0,
+  "ic": [
+   67.8,
+   84.2
+  ]
+ },
+ "revisados_manual": 67,
  "lex_total": {
   "culpabilizacao": 986,
   "ofensa_moral_sexual": 540,
-  "vitimizacao_masculina": 1510,
+  "vitimizacao_masculina": 1443,
   "aprovacao_violencia": 48,
   "controle_posse": 42,
-  "vies_machista": 3081,
+  "vies_machista": 3014,
   "motivo_passional": 4659,
   "manosfera": 1124,
   "violencia_punitiva": 5453,
@@ -156,7 +175,7 @@
  },
  "lex_por_grupo_pct": {
   "vies_machista": {
-   "Caso de repercussão nacional": 0.7,
+   "Caso de repercussão nacional": 0.65,
    "Feminicídio por parceiro ou ex-parceiro": 0.84,
    "Medida protetiva / monitoração eletrônica": 1.12,
    "Outros temas relacionados": 0.8,
@@ -190,8 +209,8 @@
  },
  "engajamento": {
   "vies_machista": {
-   "n": 3081,
-   "media_curtidas": 11.81,
+   "n": 3014,
+   "media_curtidas": 12.07,
    "mediana": 0.0
   },
   "contestacao": {
@@ -210,11 +229,11 @@
    "mediana": 0.0
   }
  },
- "mach_em_respostas_pct": 63.7,
+ "mach_em_respostas_pct": 62.9,
  "respostas_no_corpus_pct": 45.3,
- "autores_machistas": 2507,
+ "autores_machistas": 2506,
  "autores_1_item": 2236,
- "top5pct_autores_share": 17.9,
+ "top5pct_autores_share": 16.2,
  "top5pct_n": 125,
  "serie_anual": {
   "2018": {
@@ -267,7 +286,7 @@
   },
   "2026": {
    "n": 108134,
-   "mach": 0.94,
+   "mach": 0.88,
    "pun": 2.06,
    "con": 1.57
   }

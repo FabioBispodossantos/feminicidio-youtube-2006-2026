@@ -26,14 +26,21 @@ for n, gr in zip(am["n"], am["Grupo"]):
 for gr, (n, k) in g.items():
     chk("grupo " + gr, k, R["amostra_por_grupo"][gr]["machista"])
 # engajamento dos itens do dicionário (recalculado a partir das marcas)
-sys.path.insert(0, "."); from lexico import classificar, VIES_MACHISTA
+sys.path.insert(0, "."); from lexico import classificar, norm, VIES_MACHISTA
 soma = n = 0
 for r in rows:
     c = classificar(r["Comentário"])
+    t = norm(r["Comentário"])
+    if "revisionismo" in t and "legislac" in t and "laudo" in t:  # revisão manual (ver classificar.py)
+        continue
     if any(c[k] for k in VIES_MACHISTA):
         n += 1; soma += int(float(r["Curtidas"] or 0))
 chk("lex_vies_machista", n, R["lex_total"]["vies_machista"])
 chk("media_curtidas_machista", round(soma / n, 2), R["engajamento"]["vies_machista"]["media_curtidas"])
+pm = [x[-1] for x in open("prec_mach_cod.txt").read().split()]
+chk("precisao_machista", pm.count("S"), R["precisao_dic_machista"]["confirmados"])
+pp = [x[-1] for x in open("prec_pun_cod.txt").read().split()]
+chk("precisao_punitiva", pp.count("S"), R["precisao_dic_punitiva"]["confirmados"])
 for nome, igual, a, b in ok:
     print("OK " if igual else "DIF", nome, a, b)
 print("divergências:", sum(not x[1] for x in ok))

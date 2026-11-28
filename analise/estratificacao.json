@@ -1,0 +1,1023 @@
+{
+ "geral": {
+  "n": 347336,
+  "videos": 1525,
+  "machista": 8.68,
+  "culpa": 2.84,
+  "vitim": 4.15,
+  "ofensa": 1.55,
+  "punitiva": 15.7,
+  "contest": 16.02,
+  "passional": 13.41,
+  "manosfera": 3.24
+ },
+ "periodo": {
+  "2008–2014": {
+   "n": 207,
+   "videos": 21,
+   "machista": 9.66,
+   "culpa": 9.66,
+   "vitim": 0.0,
+   "ofensa": 0.0,
+   "punitiva": 4.83,
+   "contest": 28.99,
+   "passional": 0.0,
+   "manosfera": 0.0
+  },
+  "2015–2019": {
+   "n": 12780,
+   "videos": 154,
+   "machista": 9.39,
+   "culpa": 4.38,
+   "vitim": 2.19,
+   "ofensa": 2.97,
+   "punitiva": 17.21,
+   "contest": 19.33,
+   "passional": 6.73,
+   "manosfera": 0.47
+  },
+  "2020–2022": {
+   "n": 73759,
+   "videos": 352,
+   "machista": 9.71,
+   "culpa": 3.58,
+   "vitim": 4.05,
+   "ofensa": 1.97,
+   "punitiva": 13.23,
+   "contest": 16.81,
+   "passional": 21.19,
+   "manosfera": 2.06
+  },
+  "2023–2026": {
+   "n": 260590,
+   "videos": 1291,
+   "machista": 8.35,
+   "culpa": 2.55,
+   "vitim": 4.28,
+   "ofensa": 1.37,
+   "punitiva": 16.33,
+   "contest": 15.63,
+   "passional": 11.55,
+   "manosfera": 3.71
+  }
+ },
+ "regiao": {
+  "N": {
+   "n": 1582,
+   "videos": 37,
+   "machista": 11.38,
+   "culpa": 2.53,
+   "vitim": 7.59,
+   "ofensa": 1.26,
+   "punitiva": 27.18,
+   "contest": 8.85,
+   "passional": 8.22,
+   "manosfera": 1.9
+  },
+  "NE": {
+   "n": 2947,
+   "videos": 77,
+   "machista": 9.16,
+   "culpa": 1.36,
+   "vitim": 5.77,
+   "ofensa": 2.04,
+   "punitiva": 18.32,
+   "contest": 13.91,
+   "passional": 11.88,
+   "manosfera": 1.02
+  },
+  "CO": {
+   "n": 8839,
+   "videos": 76,
+   "machista": 8.26,
+   "culpa": 2.26,
+   "vitim": 1.81,
+   "ofensa": 4.3,
+   "punitiva": 24.78,
+   "contest": 7.69,
+   "passional": 6.0,
+   "manosfera": 1.7
+  },
+  "SE": {
+   "n": 15126,
+   "videos": 165,
+   "machista": 8.79,
+   "culpa": 3.37,
+   "vitim": 4.63,
+   "ofensa": 0.6,
+   "punitiva": 47.2,
+   "contest": 15.67,
+   "passional": 8.07,
+   "manosfera": 8.73
+  },
+  "S": {
+   "n": 4923,
+   "videos": 58,
+   "machista": 3.25,
+   "culpa": 2.03,
+   "vitim": 1.02,
+   "ofensa": 0.0,
+   "punitiva": 28.64,
+   "contest": 19.09,
+   "passional": 6.5,
+   "manosfera": 2.84
+  },
+  "sem UF no título": {
+   "n": 313919,
+   "videos": 1112,
+   "machista": 8.75,
+   "culpa": 2.86,
+   "vitim": 4.21,
+   "ofensa": 1.54,
+   "punitiva": 13.64,
+   "contest": 16.28,
+   "passional": 14.03,
+   "manosfera": 3.05
+  }
+ },
+ "casos": {
+  "Ana Hickmann": {
+   "n": 11570,
+   "videos": 13,
+   "machista": 10.8,
+   "culpa": 2.25,
+   "vitim": 7.17,
+   "ofensa": 1.56,
+   "punitiva": 1.82,
+   "contest": 12.36,
+   "passional": 14.0,
+   "manosfera": 2.07
+  },
+  "Eliza Samudio": {
+   "n": 24728,
+   "videos": 28,
+   "machista": 5.58,
+   "culpa": 1.94,
+   "vitim": 1.74,
+   "ofensa": 1.66,
+   "punitiva": 12.9,
+   "contest": 7.68,
+   "passional": 1.98,
+   "manosfera": 0.12
+  },
+  "Eloá Pimentel": {
+   "n": 20051,
+   "videos": 26,
+   "machista": 3.74,
+   "culpa": 1.75,
+   "vitim": 1.3,
+   "ofensa": 0.7,
+   "punitiva": 5.98,
+   "contest": 8.13,
+   "passional": 3.14,
+   "manosfera": 0.1
+  },
+  "Luana Piovani": {
+   "n": 3243,
+   "videos": 17,
+   "machista": 7.4,
+   "culpa": 3.08,
+   "vitim": 1.85,
+   "ofensa": 1.23,
+   "punitiva": 0.93,
+   "contest": 13.57,
+   "passional": 20.35,
+   "manosfera": 2.78
+  },
+  "Maria da Penha": {
+   "n": 2856,
+   "videos": 3,
+   "machista": 14.01,
+   "culpa": 1.05,
+   "vitim": 11.9,
+   "ofensa": 1.4,
+   "punitiva": 2.1,
+   "contest": 28.01,
+   "passional": 19.61,
+   "manosfera": 0.7
+  },
+  "Mércia Nakashima": {
+   "n": 9289,
+   "videos": 27,
+   "machista": 8.72,
+   "culpa": 5.17,
+   "vitim": 3.01,
+   "ofensa": 0.65,
+   "punitiva": 22.5,
+   "contest": 17.01,
+   "passional": 3.55,
+   "manosfera": 0.0
+  },
+  "Sandra Gomide": {
+   "n": 4061,
+   "videos": 18,
+   "machista": 4.68,
+   "culpa": 0.49,
+   "vitim": 3.94,
+   "ofensa": 0.49,
+   "punitiva": 7.63,
+   "contest": 13.54,
+   "passional": 4.92,
+   "manosfera": 0.49
+  },
+  "Tainara Souza Santos": {
+   "n": 6610,
+   "videos": 19,
+   "machista": 4.84,
+   "culpa": 1.36,
+   "vitim": 2.57,
+   "ofensa": 0.91,
+   "punitiva": 81.24,
+   "contest": 16.19,
+   "passional": 2.72,
+   "manosfera": 6.05
+  },
+  "Tatiane Spitzner": {
+   "n": 22848,
+   "videos": 27,
+   "machista": 3.33,
+   "culpa": 2.06,
+   "vitim": 0.61,
+   "ofensa": 0.66,
+   "punitiva": 9.94,
+   "contest": 25.34,
+   "passional": 2.71,
+   "manosfera": 0.09
+  },
+  "Vanessa Ricarte": {
+   "n": 1532,
+   "videos": 7,
+   "machista": 3.92,
+   "culpa": 2.61,
+   "vitim": 0.65,
+   "ofensa": 0.65,
+   "punitiva": 4.57,
+   "contest": 18.93,
+   "passional": 0.65,
+   "manosfera": 0.65
+  },
+  "Ângela Diniz": {
+   "n": 14029,
+   "videos": 25,
+   "machista": 11.9,
+   "culpa": 6.42,
+   "vitim": 2.0,
+   "ofensa": 3.35,
+   "punitiva": 4.35,
+   "contest": 39.28,
+   "passional": 23.38,
+   "manosfera": 0.93
+  }
+ },
+ "grupo": {
+  "Caso de repercussão nacional": {
+   "n": 123565,
+   "videos": 243,
+   "machista": 6.46,
+   "culpa": 2.67,
+   "vitim": 2.43,
+   "ofensa": 1.3,
+   "punitiva": 12.8,
+   "contest": 17.26,
+   "passional": 7.3,
+   "manosfera": 0.8
+  },
+  "Feminicídio por parceiro ou ex-parceiro": {
+   "n": 79088,
+   "videos": 620,
+   "machista": 8.38,
+   "culpa": 3.12,
+   "vitim": 2.92,
+   "ofensa": 2.05,
+   "punitiva": 20.93,
+   "contest": 18.95,
+   "passional": 26.84,
+   "manosfera": 5.66
+  },
+  "Medida protetiva / monitoração eletrônica": {
+   "n": 4543,
+   "videos": 99,
+   "machista": 11.23,
+   "culpa": 2.2,
+   "vitim": 6.82,
+   "ofensa": 2.2,
+   "punitiva": 27.07,
+   "contest": 10.35,
+   "passional": 3.3,
+   "manosfera": 2.64
+  },
+  "Outros temas relacionados": {
+   "n": 57369,
+   "videos": 215,
+   "machista": 8.02,
+   "culpa": 2.75,
+   "vitim": 3.83,
+   "ofensa": 1.32,
+   "punitiva": 18.72,
+   "contest": 11.91,
+   "passional": 6.71,
+   "manosfera": 3.94
+  },
+  "Tentativa de feminicídio": {
+   "n": 23665,
+   "videos": 133,
+   "machista": 7.69,
+   "culpa": 3.25,
+   "vitim": 2.49,
+   "ofensa": 1.9,
+   "punitiva": 24.38,
+   "contest": 17.11,
+   "passional": 32.71,
+   "manosfera": 1.86
+  },
+  "Violência física e doméstica": {
+   "n": 59106,
+   "videos": 215,
+   "machista": 14.55,
+   "culpa": 2.77,
+   "vitim": 10.19,
+   "ofensa": 1.46,
+   "punitiva": 7.48,
+   "contest": 13.52,
+   "passional": 7.78,
+   "manosfera": 4.99
+  }
+ },
+ "canais": {
+  "Beto Ribeiro - CANAL OFICIAL": {
+   "n": 56259,
+   "videos": 44,
+   "machista": 4.57,
+   "culpa": 2.52,
+   "vitim": 1.37,
+   "ofensa": 0.64,
+   "punitiva": 9.97,
+   "contest": 22.93,
+   "passional": 4.03,
+   "manosfera": 1.05
+  },
+  "g1": {
+   "n": 30846,
+   "videos": 42,
+   "machista": 6.84,
+   "culpa": 1.26,
+   "vitim": 5.06,
+   "ofensa": 0.13,
+   "punitiva": 21.56,
+   "contest": 15.27,
+   "passional": 5.64,
+   "manosfera": 10.76
+  },
+  "SBT News": {
+   "n": 30330,
+   "videos": 127,
+   "machista": 12.89,
+   "culpa": 5.24,
+   "vitim": 4.48,
+   "ofensa": 3.0,
+   "punitiva": 16.42,
+   "contest": 19.82,
+   "passional": 43.36,
+   "manosfera": 3.3
+  },
+  "Domingo Espetacular": {
+   "n": 16990,
+   "videos": 7,
+   "machista": 7.47,
+   "culpa": 3.3,
+   "vitim": 2.18,
+   "ofensa": 1.94,
+   "punitiva": 22.07,
+   "contest": 12.71,
+   "passional": 7.53,
+   "manosfera": 0.71
+  },
+  "Investigação Criminal": {
+   "n": 12847,
+   "videos": 23,
+   "machista": 5.68,
+   "culpa": 2.34,
+   "vitim": 3.04,
+   "ofensa": 0.31,
+   "punitiva": 9.11,
+   "contest": 15.1,
+   "passional": 4.44,
+   "manosfera": 0.16
+  },
+  "SBT Jornalismo e SBT News": {
+   "n": 11873,
+   "videos": 52,
+   "machista": 8.42,
+   "culpa": 3.71,
+   "vitim": 3.37,
+   "ofensa": 1.18,
+   "punitiva": 24.76,
+   "contest": 10.28,
+   "passional": 8.76,
+   "manosfera": 3.54
+  },
+  "RECORD CABO VERDE": {
+   "n": 10069,
+   "videos": 41,
+   "machista": 5.86,
+   "culpa": 2.58,
+   "vitim": 1.99,
+   "ofensa": 1.09,
+   "punitiva": 10.23,
+   "contest": 8.94,
+   "passional": 8.34,
+   "manosfera": 2.28
+  },
+  "Cidade Alerta": {
+   "n": 8706,
+   "videos": 25,
+   "machista": 3.68,
+   "culpa": 2.41,
+   "vitim": 0.92,
+   "ofensa": 0.34,
+   "punitiva": 19.53,
+   "contest": 2.64,
+   "passional": 5.4,
+   "manosfera": 0.69
+  },
+  "Notícias RedeTV": {
+   "n": 8107,
+   "videos": 5,
+   "machista": 14.31,
+   "culpa": 1.97,
+   "vitim": 10.11,
+   "ofensa": 2.47,
+   "punitiva": 2.84,
+   "contest": 11.72,
+   "passional": 7.03,
+   "manosfera": 6.54
+  },
+  "Jaqueline Guerreiro": {
+   "n": 7227,
+   "videos": 3,
+   "machista": 11.07,
+   "culpa": 4.15,
+   "vitim": 4.7,
+   "ofensa": 2.21,
+   "punitiva": 4.84,
+   "contest": 14.25,
+   "passional": 4.57,
+   "manosfera": 0.0
+  }
+ },
+ "vinculo": {
+  "Companheiro": {
+   "n": 5919,
+   "videos": 62,
+   "machista": 6.42,
+   "culpa": 3.21,
+   "vitim": 1.18,
+   "ofensa": 1.69,
+   "punitiva": 22.13,
+   "contest": 16.05,
+   "passional": 8.11,
+   "manosfera": 2.03
+  },
+  "Ex-marido / ex-companheiro": {
+   "n": 17139,
+   "videos": 143,
+   "machista": 12.84,
+   "culpa": 3.09,
+   "vitim": 7.99,
+   "ofensa": 1.81,
+   "punitiva": 17.5,
+   "contest": 11.79,
+   "passional": 16.98,
+   "manosfera": 3.5
+  },
+  "Ex-namorado": {
+   "n": 8845,
+   "videos": 40,
+   "machista": 5.54,
+   "culpa": 2.6,
+   "vitim": 1.7,
+   "ofensa": 0.9,
+   "punitiva": 24.31,
+   "contest": 8.37,
+   "passional": 5.43,
+   "manosfera": 1.92
+  },
+  "Marido / esposo": {
+   "n": 60490,
+   "videos": 128,
+   "machista": 7.87,
+   "culpa": 2.88,
+   "vitim": 3.01,
+   "ofensa": 1.82,
+   "punitiva": 12.35,
+   "contest": 16.33,
+   "passional": 22.19,
+   "manosfera": 4.27
+  },
+  "Namorado": {
+   "n": 19551,
+   "videos": 54,
+   "machista": 7.98,
+   "culpa": 2.86,
+   "vitim": 3.84,
+   "ofensa": 1.07,
+   "punitiva": 16.52,
+   "contest": 20.41,
+   "passional": 6.5,
+   "manosfera": 4.96
+  },
+  "Não identificado": {
+   "n": 235392,
+   "videos": 1098,
+   "machista": 8.82,
+   "culpa": 2.81,
+   "vitim": 4.36,
+   "ofensa": 1.53,
+   "punitiva": 15.88,
+   "contest": 16.18,
+   "passional": 11.91,
+   "manosfera": 2.89
+  }
+ },
+ "popularidade_cortes": [
+  1300.0,
+  5500.0,
+  40000.0
+ ],
+ "popularidade": {
+  "Q1 (menos vistos)": {
+   "n": 1238,
+   "videos": 385,
+   "machista": 14.54,
+   "culpa": 1.62,
+   "vitim": 12.12,
+   "ofensa": 0.0,
+   "punitiva": 17.77,
+   "contest": 29.89,
+   "passional": 11.31,
+   "manosfera": 18.58
+  },
+  "Q2": {
+   "n": 4909,
+   "videos": 379,
+   "machista": 13.85,
+   "culpa": 1.83,
+   "vitim": 10.59,
+   "ofensa": 1.02,
+   "punitiva": 25.26,
+   "contest": 15.48,
+   "passional": 8.56,
+   "manosfera": 9.37
+  },
+  "Q3": {
+   "n": 25687,
+   "videos": 380,
+   "machista": 12.73,
+   "culpa": 3.27,
+   "vitim": 7.79,
+   "ofensa": 1.52,
+   "punitiva": 25.69,
+   "contest": 12.3,
+   "passional": 9.81,
+   "manosfera": 4.71
+  },
+  "Q4 (mais vistos)": {
+   "n": 315502,
+   "videos": 381,
+   "machista": 8.24,
+   "culpa": 2.82,
+   "vitim": 3.73,
+   "ofensa": 1.57,
+   "punitiva": 14.73,
+   "contest": 16.28,
+   "passional": 13.79,
+   "manosfera": 2.96
+  }
+ },
+ "tempo": {
+  "até 1 dia": {
+   "n": 134568,
+   "videos": 1525,
+   "machista": 8.55,
+   "culpa": 2.61,
+   "vitim": 4.49,
+   "ofensa": 1.2,
+   "punitiva": 20.52,
+   "contest": 15.92,
+   "passional": 11.54,
+   "manosfera": 5.22
+  },
+  "2 a 7 dias": {
+   "n": 53429,
+   "videos": 822,
+   "machista": 9.15,
+   "culpa": 2.99,
+   "vitim": 4.55,
+   "ofensa": 1.5,
+   "punitiva": 17.2,
+   "contest": 17.76,
+   "passional": 13.55,
+   "manosfera": 3.33
+  },
+  "8 a 30 dias": {
+   "n": 32157,
+   "videos": 607,
+   "machista": 8.4,
+   "culpa": 2.89,
+   "vitim": 3.7,
+   "ofensa": 1.87,
+   "punitiva": 12.22,
+   "contest": 16.42,
+   "passional": 16.92,
+   "manosfera": 2.27
+  },
+  "1 mês a 1 ano": {
+   "n": 55912,
+   "videos": 655,
+   "machista": 9.48,
+   "culpa": 2.95,
+   "vitim": 4.69,
+   "ofensa": 1.75,
+   "punitiva": 10.78,
+   "contest": 16.65,
+   "passional": 16.44,
+   "manosfera": 1.84
+  },
+  "mais de 1 ano": {
+   "n": 71270,
+   "videos": 392,
+   "machista": 8.07,
+   "culpa": 3.04,
+   "vitim": 3.02,
+   "ofensa": 1.96,
+   "punitiva": 10.9,
+   "contest": 14.26,
+   "passional": 12.89,
+   "manosfera": 0.95
+  }
+ },
+ "tempo_share": {
+  "até 1 dia": 38.7,
+  "2 a 7 dias": 15.4,
+  "8 a 30 dias": 9.3,
+  "1 mês a 1 ano": 16.1,
+  "mais de 1 ano": 20.5
+ },
+ "tipo": {
+  "comentário": {
+   "n": 189904,
+   "videos": 1525,
+   "machista": 5.89,
+   "culpa": 2.45,
+   "vitim": 2.67,
+   "ofensa": 0.67,
+   "punitiva": 20.95,
+   "contest": 14.5,
+   "passional": 10.81,
+   "manosfera": 2.19
+  },
+  "resposta": {
+   "n": 157432,
+   "videos": 1018,
+   "machista": 12.04,
+   "culpa": 3.3,
+   "vitim": 5.95,
+   "ofensa": 2.62,
+   "punitiva": 9.36,
+   "contest": 17.86,
+   "passional": 16.56,
+   "manosfera": 4.5
+  }
+ },
+ "respostas_a_machista": {
+  "n": 1892,
+  "videos": 186,
+  "machista": 68.18,
+  "culpa": 11.63,
+  "vitim": 52.33,
+  "ofensa": 4.76,
+  "punitiva": 3.7,
+  "contest": 24.31,
+  "passional": 29.07,
+  "manosfera": 10.04
+ },
+ "respostas_a_punitivo": {
+  "n": 2739,
+  "videos": 298,
+  "machista": 8.03,
+  "culpa": 1.46,
+  "vitim": 4.75,
+  "ofensa": 1.1,
+  "punitiva": 146.77,
+  "contest": 12.05,
+  "passional": 10.95,
+  "manosfera": 3.65
+ },
+ "respostas_a_outros": {
+  "n": 152819,
+  "videos": 1009,
+  "machista": 11.42,
+  "culpa": 3.23,
+  "vitim": 5.39,
+  "ofensa": 2.62,
+  "punitiva": 6.97,
+  "contest": 17.89,
+  "passional": 16.5,
+  "manosfera": 4.45
+ },
+ "respostas_medias": {
+  "machista": 1.69,
+  "punitivo": 0.69,
+  "contestacao": 1.42,
+  "demais": 0.82
+ },
+ "sem_resposta_pct": {
+  "machista": 74.2,
+  "demais": 83.6
+ },
+ "top1_limite_curtidas": 165.0,
+ "top1": {
+  "n": 3493,
+  "videos": 260,
+  "machista": 8.3,
+  "culpa": 2.0,
+  "vitim": 4.87,
+  "ofensa": 1.15,
+  "punitiva": 15.75,
+  "contest": 22.9,
+  "passional": 22.62,
+  "manosfera": 1.72
+ },
+ "zero_curtidas": {
+  "n": 178009,
+  "videos": 1427,
+  "machista": 8.54,
+  "culpa": 2.6,
+  "vitim": 3.85,
+  "ofensa": 2.02,
+  "punitiva": 15.78,
+  "contest": 13.27,
+  "passional": 12.2,
+  "manosfera": 3.16
+ },
+ "pct_zero_curtidas": 51.2,
+ "curtidas_share_top1pct_itens": 58.9,
+ "videos_metade_itens": 81,
+ "itens_top10_videos_pct": 12.5,
+ "palavras_machista": [
+  [
+   "interesseira",
+   182,
+   10.01
+  ],
+  [
+   "safada",
+   104,
+   9.43
+  ],
+  [
+   "vagabunda",
+   79,
+   9.15
+  ],
+  [
+   "misandria",
+   75,
+   9.09
+  ],
+  [
+   "interesseiras",
+   60,
+   8.87
+  ],
+  [
+   "puta",
+   105,
+   5.77
+  ],
+  [
+   "falsas",
+   399,
+   5.31
+  ],
+  [
+   "acusacoes",
+   290,
+   5.13
+  ],
+  [
+   "falsa",
+   435,
+   5.02
+  ],
+  [
+   "acusacao",
+   309,
+   4.96
+  ],
+  [
+   "provocou",
+   44,
+   4.42
+  ],
+  [
+   "denuncias",
+   129,
+   4.37
+  ],
+  [
+   "procurou",
+   185,
+   4.36
+  ],
+  [
+   "mereceu",
+   84,
+   4.13
+  ],
+  [
+   "feminismo",
+   146,
+   3.73
+  ],
+  [
+   "igualdade",
+   48,
+   3.43
+  ],
+  [
+   "denuncia",
+   133,
+   3.05
+  ],
+  [
+   "dedo",
+   43,
+   2.9
+  ],
+  [
+   "apanhar",
+   78,
+   2.86
+  ],
+  [
+   "feminista",
+   63,
+   2.5
+  ],
+  [
+   "podre",
+   52,
+   2.46
+  ],
+  [
+   "culpa",
+   322,
+   2.36
+  ],
+  [
+   "achou",
+   70,
+   2.31
+  ],
+  [
+   "feministas",
+   45,
+   2.26
+  ],
+  [
+   "sofrem",
+   45,
+   2.21
+  ],
+  [
+   "genero",
+   42,
+   2.16
+  ],
+  [
+   "pediu",
+   48,
+   2.1
+  ],
+  [
+   "homens",
+   498,
+   2.08
+  ],
+  [
+   "justifica",
+   127,
+   2.0
+  ],
+  [
+   "merece",
+   144,
+   1.95
+  ]
+ ],
+ "enquadramento_titulo": {
+  "conduta_ciume_credibilidade": {
+   "n": 35696,
+   "videos": 36,
+   "machista": 17.71,
+   "culpa": 5.66,
+   "vitim": 8.82,
+   "ofensa": 3.28,
+   "punitiva": 6.86,
+   "contest": 13.95,
+   "passional": 34.54,
+   "manosfera": 3.08
+  },
+  "demais": {
+   "n": 311640,
+   "videos": 1489,
+   "machista": 7.64,
+   "culpa": 2.52,
+   "vitim": 3.62,
+   "ofensa": 1.36,
+   "punitiva": 16.71,
+   "contest": 16.26,
+   "passional": 10.99,
+   "manosfera": 3.25
+  }
+ },
+ "enquadramento_chi2": {
+  "chi2": 376.9,
+  "p": 5.822974343601762e-84,
+  "razao": 2.32
+ },
+ "enquadramento_titulos": [
+  "#BalançoGeral: Homem de 35 anos mata esposa por causa de ciúmes e foge em Maputo",
+  "20 ANOS DA LEI MARIA DA PENHA: ADVOGADO DO EX-MARIDO REVELA O OUTRO LADO DO CASO #695",
+  "A NAMORADA DE TR4F1CANTE MORTA E CORTADA POR PUBLICAR FOTO DE BIQUINI",
+  "A lei Maria da Penha é uma grande mentira - Maria da Penha - Investigacao Paralela",
+  "AGRESSOR DE MARIA DA PENHA É INOCENTE | LEDA NAGLE | RICARDO VENTURA",
+  "ALEXANDRE CORREA REVELA SUPOSTA TRAIÇÃO DE ANA HICKMANN",
+  "ALEXANDRE CORREA TRAZ SUA VERSÃO DO CASO ANA HICKMANN NO PÂNICO; VEJA NA ÍNTEGRA",
+  "ANALISAMOS O PROCESSO DA MARIA DA PENHA",
+  "Adriana Araújo: Matar por ciúme não é banal | Jornal da Band",
+  "Ana Hickmann: A Maior FARSA do Brasil?",
+  "Caso Bianca: jovem é morta após publicar foto de biquíni | Primeiro Impacto (07/01/21)",
+  "Caso Maria da Penha: a Reviravolta que Chocou",
+  "Caso Tainara: por que ciúme não justifica a violência? - PodPeople Inverso com Dra. Ana Beatriz",
+  "Ciúmes terminam em tragédia: jovem é morta no Paraná e companheiro é apontado como autor",
+  "Condenados por feminicídio revelam arrependimento após crise de ciúmes | Jornal da Band",
+  "Crime brutal: Homem mata esposa e esfaqueia amante por suspeita de traição",
+  "Detento mata a esposa dentro da cela depois que ela confessou uma traição",
+  "ELA TEVE SUA VIDA INTERROMPIDA POR POSTAR UMA FOTO DE BIQUÍNI - CASO BIANCA LOURENÇO",
+  "EM PEDAÇOS POR FOTO DE BIQUÍNI? O CASO BIANCA LOURENÇO",
+  "Ex-marido espanca mulher, que morre no hospital: crime teria sido cometido por ciúme doentio!",
+  "Frieza: Após ser preso, homem confessa assassinato de esposa por ciúmes - BGM",
+  "Grávida é agredida por namorado após ciúme de seguidor de 12 anos | #AloVoce",
+  "Homem agride mulher após ciúmes e é preso: \"Não é justo\"",
+  "Homem ciumento mata a ex-mulher 15 dias após o divórcio e foge",
+  "Homem mata a esposa grávida dois dias antes do parto por causa de ciúme",
+  "Homem traído mata esposa e esfaqueia o amante; este, diz que viu fotos comprometedoras",
+  "MARIDO DA TATIANE SPITZNER É INOCENTE? | Não Minta Pra Mim #190",
+  "Marido mata a esposa após ter traição exposta pelo filho dela | CIDADE ALERTA",
+  "Mulher que se envolvia com cunhado descobre que ele abusou da filha; Jane foi encontrada morta",
+  "Mulher é espancada e jogada da escada pelo marido ao questionar mensagem da amante dele",
+  "MÃE DE LUIS FELIPE MANVAILER GARANTE: MEU FILHO NÃO TIROU A VIDA DE TATIANE SPITZNER - CRIME S/A",
+  "MÉRCIA NAKASHIMA AMOU DE MENOS? COMENTADO POR BETO RIBEIRO - CRIME S/A",
+  "Pai de jovem desaparecida após postar foto de biquíni acredita que ela esteja morta",
+  "Por ciúmes, relação amorosa termina em feminicídio no interior de SP | Jornal da Band",
+  "REVIRAVOLTA NO CASO ELIZA SAMUDIO!💣 VEJA REVELAÇÕES INÉDITAS DO CASO! - JORGE LORDELLO",
+  "Reviravolta: Investigação pode inocentar acusado de planejar morte da mulher e filha em rio"
+ ],
+ "amostra_por_tipo": {
+  "comentário": {
+   "n": 282,
+   "machista": 19,
+   "pct": 6.7,
+   "ic": [
+    4.4,
+    10.3
+   ],
+   "X": 18,
+   "K": 9
+  },
+  "resposta": {
+   "n": 198,
+   "machista": 25,
+   "pct": 12.6,
+   "ic": [
+    8.7,
+    18.0
+   ],
+   "X": 12,
+   "K": 4
+  }
+ },
+ "amostra_por_tipo_chi2": {
+  "chi2": 4.84,
+  "p": 0.028
+ },
+ "repetidos": {
+  "grupos": 272,
+  "itens": 2629,
+  "grupos_machistas": 5,
+  "itens_machistas": 43,
+  "maior_copia_machista": 19
+ }
+}

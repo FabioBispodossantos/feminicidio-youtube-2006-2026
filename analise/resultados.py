@@ -60,6 +60,17 @@ R["lexico_vs_manual"] = {"vp": tp, "fp": fp, "fn": fn,
                          "precisao": round(100 * tp / (tp + fp), 1) if tp + fp else None,
                          "sensibilidade": round(100 * tp / (tp + fn), 1) if tp + fn else None}
 
+# ---- precisão do dicionário: amostras aleatórias de itens marcados, lidas e codificadas
+def precisao(arq_cod):
+    c = [x[-1] for x in open(arq_cod).read().split()]
+    k, n = c.count("S"), len(c)
+    return {"n": n, "confirmados": k, "pct": round(100 * k / n, 1), "ic": wilson(k, n)}
+
+
+R["precisao_dic_machista"] = precisao("prec_mach_cod.txt")
+R["precisao_dic_punitiva"] = precisao("prec_pun_cod.txt")
+R["revisados_manual"] = int(df["revisado_manual"].sum()) if "revisado_manual" in df else 0
+
 # ---- dicionário no corpus completo
 cats = ["culpabilizacao", "ofensa_moral_sexual", "vitimizacao_masculina", "aprovacao_violencia", "controle_posse",
         "vies_machista", "motivo_passional", "manosfera", "violencia_punitiva", "contestacao"]

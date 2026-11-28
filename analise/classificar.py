@@ -47,6 +47,17 @@ for k, rx in COMP.items():
         pre.loc[pre] = [casa(k, t) for t in txt[pre]]
     df[k] = pre
 df["vies_machista"] = df[VIES_MACHISTA].any(axis=1)
+
+# ---------------------------------------------------------------- revisão manual
+# Na checagem dupla, os textos longos marcados pelo dicionário foram lidos. Um texto de
+# cerca de 2.300 caracteres, publicado 67 vezes pelo mesmo perfil no mesmo vídeo, refuta a
+# campanha de desinformação contra Maria da Penha e só foi marcado por citar os argumentos
+# que contesta. Esses itens são reclassificados como contestação.
+REVISADOS_CONTESTACAO = [r"revisionismo", r"legislac", r"laudo"]
+rev = txt.str.contains(REVISADOS_CONTESTACAO[0]) & txt.str.contains(REVISADOS_CONTESTACAO[1]) & txt.str.contains(REVISADOS_CONTESTACAO[2])
+df.loc[rev, VIES_MACHISTA + ["vies_machista", "manosfera", "motivo_passional"]] = False
+df.loc[rev, "contestacao"] = True
+df["revisado_manual"] = rev
 df["Data"] = pd.to_datetime(df["Data do comentário"], errors="coerce")
 df["Ano"] = df["Data"].dt.year
 df.to_pickle("classificado.pkl")

@@ -49,6 +49,8 @@ Scripts usados no artigo *Quando a culpa muda de lugar: machismo, culpabilizaç�
 | `classificar.py` | Classifica cada vídeo em um de seis grupos (pelo título) e aplica o dicionário aos comentários |
 | `resultados.py` | Calcula todos os números do artigo (IC de Wilson, qui-quadrado, engajamento, perfis, série anual) e grava `resultados.json` |
 | `verificacao.py` | Recalcula os números de forma independente, só com a biblioteca padrão |
+| `estratificacao.py` | Taxas por mil itens segundo período, posição na conversa, tempo desde o 1º comentário, popularidade, enquadramento do título, caso, canal e vínculo; grava `estratificacao.json` |
+| `precisao_dicionario_machista.csv`, `precisao_dicionario_punitiva.csv` | Leitura de amostras de itens marcados pelo dicionário (precisão de 65,8% e 77,0%) |
 | `LIVRO_DE_CODIGOS.md` | Categorias da codificação da amostra e descrição da checagem dupla |
 | `amostra_codigos.csv` | Códigos dos 480 itens da amostra e da recodificação cega, ligados apenas aos IDs do comentário e do vídeo |
 | `resultados.json` | Números agregados usados no artigo |
@@ -62,7 +64,9 @@ python3 resultados.py      # requer a amostra (sorteio estratificado, 80 por gru
 BASE_COMENTARIOS=/caminho/da/coleta python3 verificacao.py
 ```
 
-A codificação da amostra e a análise dos dados foram feitas com apoio do Claude (Anthropic), com checagem dupla: recodificação cega de 25% da amostra (κ = 0,95) e recálculo independente de todos os números (sem divergências).
+A coleta (26 a 28 nov. 2026), a codificação da amostra e a análise dos dados foram feitas com apoio do Claude (Anthropic), com checagem dupla: recodificação cega de 25% da amostra (κ = 0,95), recálculo independente de todos os números (sem divergências) e leitura de amostras dos itens marcados pelo dicionário para medir sua precisão.
+
+**Fontes dos vídeos:** a lista completa das 2.763 reportagens, com título, canal, visualizações e endereço (URL) de cada vídeo, está em [`dados/reportagens_feminicidio_youtube.csv`](dados/reportagens_feminicidio_youtube.csv) e na planilha em `planilha/`.
 
 ## Limitações
 
