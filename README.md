@@ -39,6 +39,31 @@ pip install -r requirements.txt
 python scripts/montar_base.py dados/coleta_bruta.json
 ```
 
+## Análise dos comentários (`analise/`)
+
+Scripts usados no artigo *Quando a culpa muda de lugar: machismo, culpabilização da vítima e cultura da violência em 347 mil comentários do YouTube sobre violência contra a mulher* (Santos, 2026).
+
+| Arquivo | O que faz |
+|---|---|
+| `lexico.py` | Dicionário de expressões regulares por mecanismo discursivo, com filtro de negação |
+| `classificar.py` | Classifica cada vídeo em um de seis grupos (pelo título) e aplica o dicionário aos comentários |
+| `resultados.py` | Calcula todos os números do artigo (IC de Wilson, qui-quadrado, engajamento, perfis, série anual) e grava `resultados.json` |
+| `verificacao.py` | Recalcula os números de forma independente, só com a biblioteca padrão |
+| `LIVRO_DE_CODIGOS.md` | Categorias da codificação da amostra e descrição da checagem dupla |
+| `amostra_codigos.csv` | Códigos dos 480 itens da amostra e da recodificação cega, ligados apenas aos IDs do comentário e do vídeo |
+| `resultados.json` | Números agregados usados no artigo |
+
+O corpus completo (347.336 comentários, coletados com o [Extrator de Comentários do YouTube](https://github.com/FabioBispodossantos/extrator-comentarios-youtube)) **não é publicado** porque contém nomes de perfis e textos de pessoas físicas (LGPD). Para reproduzir, gere o CSV com o extrator a partir de `dados/reportagens_feminicidio_youtube.csv` e rode, com `BASE_COMENTARIOS` apontando para a pasta que contém `saida/comentarios_feminicidio_youtube.csv`:
+
+```bash
+cd analise
+BASE_COMENTARIOS=/caminho/da/coleta python3 classificar.py
+python3 resultados.py      # requer a amostra (sorteio estratificado, 80 por grupo, semente 2026)
+BASE_COMENTARIOS=/caminho/da/coleta python3 verificacao.py
+```
+
+A codificação da amostra e a análise dos dados foram feitas com apoio do Claude (Anthropic), com checagem dupla: recodificação cega de 25% da amostra (κ = 0,95) e recálculo independente de todos os números (sem divergências).
+
 ## Limitações
 
 - **Ano estimado.** O YouTube mostra datas relativas ("há 3 anos"), por isso o ano pode variar em ±1. É o ano de publicação do vídeo, não o ano do crime.

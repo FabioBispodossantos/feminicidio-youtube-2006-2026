@@ -1,0 +1,275 @@
+{
+ "itens": 347336,
+ "comentarios": 189904,
+ "respostas": 157432,
+ "videos_com_coment": 1525,
+ "autores": 179318,
+ "canais": 405,
+ "grupos_itens": {
+  "Caso de repercussão nacional": 123565,
+  "Feminicídio por parceiro ou ex-parceiro": 79088,
+  "Violência física e doméstica": 59106,
+  "Outros temas relacionados": 57369,
+  "Tentativa de feminicídio": 23665,
+  "Medida protetiva / monitoração eletrônica": 4543
+ },
+ "grupos_videos": {
+  "Feminicídio por parceiro ou ex-parceiro": 620,
+  "Caso de repercussão nacional": 243,
+  "Outros temas relacionados": 215,
+  "Violência física e doméstica": 215,
+  "Tentativa de feminicídio": 133,
+  "Medida protetiva / monitoração eletrônica": 99
+ },
+ "periodo": [
+  "2008-10-22",
+  "2026-11-28"
+ ],
+ "por_ano": {
+  "2008": 1,
+  "2009": 1,
+  "2010": 62,
+  "2011": 12,
+  "2012": 44,
+  "2013": 67,
+  "2014": 20,
+  "2015": 73,
+  "2016": 141,
+  "2017": 601,
+  "2018": 3445,
+  "2019": 8520,
+  "2020": 15908,
+  "2021": 38453,
+  "2022": 19398,
+  "2023": 39068,
+  "2024": 47252,
+  "2025": 66136,
+  "2026": 108134
+ },
+ "amostra_cod": {
+  "N": 393,
+  "X": 30,
+  "O": 6,
+  "C": 17,
+  "V": 20,
+  "K": 13,
+  "A": 1
+ },
+ "amostra_por_grupo": {
+  "Caso de repercussão nacional": {
+   "n": 80,
+   "machista": 6,
+   "pct": 7.5,
+   "ic": [
+    3.5,
+    15.4
+   ],
+   "contestacao": 2,
+   "punitivismo": 1
+  },
+  "Feminicídio por parceiro ou ex-parceiro": {
+   "n": 80,
+   "machista": 12,
+   "pct": 15.0,
+   "ic": [
+    8.8,
+    24.4
+   ],
+   "contestacao": 10,
+   "punitivismo": 7
+  },
+  "Medida protetiva / monitoração eletrônica": {
+   "n": 80,
+   "machista": 6,
+   "pct": 7.5,
+   "ic": [
+    3.5,
+    15.4
+   ],
+   "contestacao": 1,
+   "punitivismo": 5
+  },
+  "Outros temas relacionados": {
+   "n": 80,
+   "machista": 8,
+   "pct": 10.0,
+   "ic": [
+    5.2,
+    18.5
+   ],
+   "contestacao": 5,
+   "punitivismo": 0
+  },
+  "Tentativa de feminicídio": {
+   "n": 80,
+   "machista": 5,
+   "pct": 6.2,
+   "ic": [
+    2.7,
+    13.8
+   ],
+   "contestacao": 7,
+   "punitivismo": 0
+  },
+  "Violência física e doméstica": {
+   "n": 80,
+   "machista": 7,
+   "pct": 8.8,
+   "ic": [
+    4.3,
+    17.0
+   ],
+   "contestacao": 5,
+   "punitivismo": 0
+  }
+ },
+ "amostra_mach_ponderada": 9.8,
+ "amostra_mach_simples": {
+  "k": 44,
+  "n": 480,
+  "pct": 9.2,
+  "ic": [
+   6.9,
+   12.1
+  ]
+ },
+ "amostra_X": 30,
+ "amostra_K": 13,
+ "lexico_vs_manual": {
+  "vp": 4,
+  "fp": 0,
+  "fn": 40,
+  "precisao": 100.0,
+  "sensibilidade": 9.1
+ },
+ "lex_total": {
+  "culpabilizacao": 986,
+  "ofensa_moral_sexual": 540,
+  "vitimizacao_masculina": 1510,
+  "aprovacao_violencia": 48,
+  "controle_posse": 42,
+  "vies_machista": 3081,
+  "motivo_passional": 4659,
+  "manosfera": 1124,
+  "violencia_punitiva": 5453,
+  "contestacao": 5566
+ },
+ "lex_por_grupo_pct": {
+  "vies_machista": {
+   "Caso de repercussão nacional": 0.7,
+   "Feminicídio por parceiro ou ex-parceiro": 0.84,
+   "Medida protetiva / monitoração eletrônica": 1.12,
+   "Outros temas relacionados": 0.8,
+   "Tentativa de feminicídio": 0.77,
+   "Violência física e doméstica": 1.46
+  },
+  "violencia_punitiva": {
+   "Caso de repercussão nacional": 1.28,
+   "Feminicídio por parceiro ou ex-parceiro": 2.09,
+   "Medida protetiva / monitoração eletrônica": 2.71,
+   "Outros temas relacionados": 1.87,
+   "Tentativa de feminicídio": 2.44,
+   "Violência física e doméstica": 0.75
+  },
+  "contestacao": {
+   "Caso de repercussão nacional": 1.73,
+   "Feminicídio por parceiro ou ex-parceiro": 1.9,
+   "Medida protetiva / monitoração eletrônica": 1.03,
+   "Outros temas relacionados": 1.19,
+   "Tentativa de feminicídio": 1.71,
+   "Violência física e doméstica": 1.35
+  },
+  "motivo_passional": {
+   "Caso de repercussão nacional": 0.73,
+   "Feminicídio por parceiro ou ex-parceiro": 2.68,
+   "Medida protetiva / monitoração eletrônica": 0.33,
+   "Outros temas relacionados": 0.67,
+   "Tentativa de feminicídio": 3.27,
+   "Violência física e doméstica": 0.78
+  }
+ },
+ "engajamento": {
+  "vies_machista": {
+   "n": 3081,
+   "media_curtidas": 11.81,
+   "mediana": 0.0
+  },
+  "contestacao": {
+   "n": 5566,
+   "media_curtidas": 13.09,
+   "mediana": 1.0
+  },
+  "violencia_punitiva": {
+   "n": 5453,
+   "media_curtidas": 9.83,
+   "mediana": 0.0
+  },
+  "demais": {
+   "n": 333590,
+   "media_curtidas": 10.58,
+   "mediana": 0.0
+  }
+ },
+ "mach_em_respostas_pct": 63.7,
+ "respostas_no_corpus_pct": 45.3,
+ "autores_machistas": 2507,
+ "autores_1_item": 2236,
+ "top5pct_autores_share": 17.9,
+ "top5pct_n": 125,
+ "serie_anual": {
+  "2018": {
+   "n": 3445,
+   "mach": 0.93,
+   "pun": 2.09,
+   "con": 2.24
+  },
+  "2019": {
+   "n": 8520,
+   "mach": 0.87,
+   "pun": 1.6,
+   "con": 1.74
+  },
+  "2020": {
+   "n": 15908,
+   "mach": 0.73,
+   "pun": 1.63,
+   "con": 1.13
+  },
+  "2021": {
+   "n": 38453,
+   "mach": 1.02,
+   "pun": 1.18,
+   "con": 1.92
+  },
+  "2022": {
+   "n": 19398,
+   "mach": 1.07,
+   "pun": 1.35,
+   "con": 1.66
+  },
+  "2023": {
+   "n": 39068,
+   "mach": 0.81,
+   "pun": 0.71,
+   "con": 2.17
+  },
+  "2024": {
+   "n": 47252,
+   "mach": 0.94,
+   "pun": 0.73,
+   "con": 1.23
+  },
+  "2025": {
+   "n": 66136,
+   "mach": 0.71,
+   "pun": 2.12,
+   "con": 1.43
+  },
+  "2026": {
+   "n": 108134,
+   "mach": 0.94,
+   "pun": 2.06,
+   "con": 1.57
+  }
+ }
+}
