@@ -10,6 +10,7 @@ O material foi pensado como fonte documental complementar para pesquisa acadêmi
 |---|---|
 | `planilha/` | **Planilha Excel pronta**: base completa com link de cada vídeo e abas de resumo por ano, tipo de ocorrência, UF, vínculo com o agressor, caso de repercussão e canal (com gráfico) |
 | `dados/reportagens_feminicidio_youtube.csv` | A mesma base em CSV (UTF-8) |
+| `dados/comentarios_por_video.csv` | Totais de comentários, respostas e curtidas por vídeo (347.336 itens extraídos com o [extrator de comentários](https://github.com/FabioBispodossantos/extrator-comentarios-youtube)); sem dados pessoais |
 | `dados/coleta_bruta.json` | Coleta original, sem filtros (3.008 vídeos) |
 | `coletor/coletor_youtube.js` | Coletor que roda no console do navegador, **sem API e sem chave de acesso** |
 | `coletor/termos_de_busca.json` | Os 128 termos pesquisados |
