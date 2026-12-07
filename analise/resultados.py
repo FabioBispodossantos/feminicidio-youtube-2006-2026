@@ -46,7 +46,17 @@ for g, sub in am.groupby("Grupo"):
 R["amostra_por_grupo"] = tab
 # estimativa ponderada pelo tamanho de cada grupo no corpus
 pesos = df["Grupo"].value_counts(normalize=True)
-R["amostra_mach_ponderada"] = round(sum(pesos[g] * tab[g]["pct"] for g in tab), 1)
+# Estimativa estratificada sem arredondamento intermediário; IC sob AAS em cada estrato.
+N = len(df)
+if set(pesos.index) != set(tab):
+    raise ValueError("Estratos da amostra e do corpus não coincidem")
+p_hat = sum(pesos[g] * tab[g]["machista"] / tab[g]["n"] for g in tab)
+var = sum(pesos[g]**2 * (1 - tab[g]["n"] / int((df["Grupo"] == g).sum())) *
+          (tab[g]["machista"]/tab[g]["n"]) * (1-tab[g]["machista"]/tab[g]["n"]) /
+          (tab[g]["n"]-1) for g in tab)
+R["amostra_mach_ponderada"] = round(100*p_hat, 1)
+R["amostra_mach_ponderada_ic95"] = [round(100*max(0,p_hat-1.96*math.sqrt(var)),2),
+                                     round(100*min(1,p_hat+1.96*math.sqrt(var)),2)]
 k = int(am["mach"].sum())
 R["amostra_mach_simples"] = {"k": k, "n": len(am), "pct": round(100 * k / len(am), 1), "ic": wilson(k, len(am))}
 R["amostra_X"] = int((am["cod"] == "X").sum())
