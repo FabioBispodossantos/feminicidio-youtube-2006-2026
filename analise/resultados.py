@@ -54,7 +54,7 @@ p_hat = sum(pesos[g] * tab[g]["machista"] / tab[g]["n"] for g in tab)
 var = sum(pesos[g]**2 * (1 - tab[g]["n"] / int((df["Grupo"] == g).sum())) *
           (tab[g]["machista"]/tab[g]["n"]) * (1-tab[g]["machista"]/tab[g]["n"]) /
           (tab[g]["n"]-1) for g in tab)
-R["amostra_mach_ponderada"] = round(100*p_hat, 1)
+R["amostra_mach_ponderada"] = round(100*p_hat, 2)
 R["amostra_mach_ponderada_ic95"] = [round(100*max(0,p_hat-1.96*math.sqrt(var)),2),
                                      round(100*min(1,p_hat+1.96*math.sqrt(var)),2)]
 k = int(am["mach"].sum())
@@ -64,7 +64,10 @@ R["amostra_K"] = int((am["cod"] == "K").sum())
 
 # ---- validação do dicionário contra a codificação manual
 lexmap = df.drop_duplicates("ID do comentário").set_index("ID do comentário")["vies_machista"]
-am["lex"] = am["ID do comentário"].map(lexmap).astype(bool)
+mapped = am["ID do comentário"].map(lexmap)
+if mapped.isna().any():
+    raise ValueError("IDs da amostra ausentes no corpus")
+am["lex"] = mapped.astype(bool)
 tp = int((am["lex"] & am["mach"]).sum()); fp = int((am["lex"] & ~am["mach"]).sum()); fn = int((~am["lex"] & am["mach"]).sum())
 R["lexico_vs_manual"] = {"vp": tp, "fp": fp, "fn": fn,
                          "precisao": round(100 * tp / (tp + fp), 1) if tp + fp else None,
